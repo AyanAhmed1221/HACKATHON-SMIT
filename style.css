@@ -5,7 +5,7 @@
     box-sizing: border-box;
 }
 body {
-    max-width: 1980px; 
+    max-width: 1440px; 
     margin: 0 auto;    
     width: 100%;
 }
@@ -92,12 +92,12 @@ body {
     margin-top: 25px;
 }
 .aitext{
-    padding: 80px 350px;
+    padding: 80px 150px;
     position: relative;
 }
 .imgai{
     position: absolute;
-    margin-left: 550px;
+    margin-left: 350px;
     width: 600px;
     height: 600px;
     
@@ -223,10 +223,295 @@ body {
     font-size: 14px;
     opacity: 0.8;
     margin-top: 8px;
+    margin-bottom: 10px;
+}
+.card2{
+    width: 287px;
+    height: 440px;
+}
+.planeimg2{
+    width: 287px;
+    height: 258px;
+    margin-bottom: 20px;
+}
+.travel2{
+    font-size: 11px;
+}
+.traveldate2{
+    font-size: 11px;
+    opacity: 0.8;
+}
+.card-title2{
+    font-size: 20px;
+    margin-top: 8px; 
+}
+.card-text2{
+    font-size: 14px;
+    opacity: 0.8;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+.card3{
+    width: 287px;
+    height: 440px;
+}
+.planeimg3{
+    width: 287px;
+    height: 258px;
+    margin-bottom: 20px;
+}
+.travel3{
+    font-size: 11px;
+}
+.traveldate3{
+    font-size: 11px;
+    opacity: 0.8;
+}
+.card-title3{
+    font-size: 20px;
+    margin-top: 8px; 
+}
+.card-text3{
+    font-size: 14px;
+    opacity: 0.8;
+    margin-top: 8px;
+    margin-bottom: 10px;
 }
 .somewhere{
+    text-decoration: none;
+}
+.somewhere:hover{
+    color: black;
+}
+.popcards{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 35px;
+}
+.pop2{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 35px;
+}
+.card4{
+    width: 287px;
+    height: 440px;
+}
+.planeimg4{
+    width: 287px;
+    height: 258px;
+    margin-bottom: 20px;
+}
+.travel4{
+    font-size: 11px;
+}
+.traveldate4{
+    font-size: 11px;
+    opacity: 0.8;
+}
+.card-title4{
+    font-size: 20px;
+    margin-top: 8px; 
+}
+.card-text4{
+    font-size: 14px;
+    opacity: 0.8;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+.card5{
+    width: 287px;
+    height: 440px;
+}
+.planeimg5{
+    width: 287px;
+    height: 258px;
+    margin-bottom: 20px;
+}
+.travel5{
+    font-size: 11px;
+}
+.traveldate5{
+    font-size: 11px;
+    opacity: 0.8;
+}
+.card-title5{
+    font-size: 20px;
+    margin-top: 8px; 
+}
+.card-text5{
+    font-size: 14px;
+    opacity: 0.8;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+.card6{
+    width: 287px;
+    height: 440px;
+}
+.planeimg6{
+    width: 287px;
+    height: 258px;
+    margin-bottom: 20px;
+}
+.travel6{
+    font-size: 11px;
+}
+.traveldate6{
+    font-size: 11px;
+    opacity: 0.8;
+}
+.card-title6{
+    font-size: 20px;
+    margin-top: 8px; 
+}
+.card-text6{
+    font-size: 14px;
+    opacity: 0.8;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+.card7{
+    width: 287px;
+    height: 440px;
+}
+.planeimg7{
+    width: 287px;
+    height: 258px;
+    margin-bottom: 20px;
+}
+.travel7{
+    font-size: 11px;
+}
+.traveldate7{
+    font-size: 11px;
+    opacity: 0.8;
+}
+.card-title7{
+    font-size: 20px;
+    margin-top: 8px; 
+}
+.card-text7{
+    font-size: 14px;
+    opacity: 0.8;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+.card8{
+    width: 287px;
+    height: 440px;
+}
+.planeimg8{
+    width: 287px;
+    height: 258px;
+    margin-bottom: 20px;
+}
+.travel8{
+    font-size: 11px;
+}
+.traveldate8{
+    font-size: 11px;
+    opacity: 0.8;
+}
+.card-title8{
+    font-size: 20px;
+    margin-top: 8px; 
+}
+.card-text8{
+    font-size: 14px;
+    opacity: 0.8;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+.card9{
+    width: 287px;
+    height: 440px;
+}
+.planeimg9{
+    width: 287px;
+    height: 258px;
+    margin-bottom: 20px;
+}
+.travel9{
+    font-size: 11px;
+}
+.traveldate9{
+    font-size: 11px;
+    opacity: 0.8;
+}
+.card-title9{
+    font-size: 20px;
+    margin-top: 8px; 
+}
+.card-text9{
+    font-size: 14px;
+    opacity: 0.8;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+.popular{
+    margin-bottom: 50px;
+}
+.stories{
+    background-color: #7c4ee4;
+    width: 100%;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-around;
+}
+.deliverd{
+    font-size: 40px;
+    width: 550px;
+    text-align: center;
+    color: white;
+}
+.holder{
+    padding: 20px;
+    width: 300px;
+    border-radius: 12px;
+    border-color: transparent;
+    color: gray;
+}
+.started{
+    padding: 20px 35px ;
+    background-color: #7c4ee4;
+    border-radius: 9px;
+    color: white;
+    border-color: white;
+}
+.response{
+    color: white;
+    opacity: 0.8;
+    width: 500px;
+    text-align: center;
+}
+.footer{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
     margin-top: 15px;
 }
-.recent{
-    margin-left: 250px;
+.footerbtns{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 25px;
+}
+.btn1{
+    text-decoration: none;
+    border-color: transparent ;
+}
+.line{
+    width: 100%;
+    background-color: #7c4ee4;
+    height: 2px;
+    margin: 20px 0px 20px 0px;
+}
+.copyright{
+    margin-bottom: 30px;
+    opacity: 0.6;
 }
